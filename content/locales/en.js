@@ -163,10 +163,10 @@ export default {
   icons: {
     eyebrow: 'App icons',
     title: 'Make it yours.',
-    lede: 'Supporters can choose from seven more app icons — and ImgZen takes on the colors of the one they pick, from its logo to its background.',
+    lede: 'Pick any of eight app icons — and ImgZen takes on the colors of the one you choose, from its logo to its background.',
     label: 'App icons',
     names: { classic: 'Classic', amethyst: 'Amethyst', blush: 'Blush', ember: 'Ember', glacier: 'Glacier', lagoon: 'Lagoon', midnightGold: 'Midnight Gold', noir: 'Noir' },
-    note: 'Classic is free for everyone. The other icons come with a support subscription, and the one you choose stays when it ends. Every feature of ImgZen is free.',
+    note: 'ImgZen is completely free: every feature and every icon, for everyone. No in-app purchases.',
   },
 
   cta: {
@@ -193,9 +193,9 @@ export default {
     otherLanguages: 'Also available in',
     backHome: 'Back to ImgZen',
     privacyTitle: 'Privacy Policy',
-    privacyDescription: 'How ImgZen handles your data: no personal data is collected, and images are converted on your device. Optional purchases are handled by Apple.',
+    privacyDescription: 'How ImgZen handles your data: no personal data is collected, and images are converted on your device.',
     termsTitle: 'Terms of Use',
-    termsDescription: 'The terms of use for the ImgZen app: Apple’s Standard EULA plus a few short additions — optional purchases, liability.',
+    termsDescription: 'The terms of use for the ImgZen app: Apple’s Standard EULA plus a few short additions — liability, open source.',
     redirecting: 'Redirecting…',
   },
 };

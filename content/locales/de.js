@@ -162,10 +162,10 @@ export default {
   icons: {
     eyebrow: 'App-Symbole',
     title: 'Mach es zu deinem.',
-    lede: 'Als Dankeschön für Unterstützer gibt es sieben weitere App-Symbole — und ImgZen nimmt die Farben des gewählten an, vom Logo bis zum Hintergrund.',
+    lede: 'Wähle eines von acht App-Symbolen — und ImgZen nimmt die Farben des gewählten an, vom Logo bis zum Hintergrund.',
     label: 'App-Symbole',
     names: { classic: 'Klassisch', amethyst: 'Amethyst', blush: 'Zartrosa', ember: 'Glut', glacier: 'Gletscher', lagoon: 'Lagune', midnightGold: 'Mitternachtsgold', noir: 'Noir' },
-    note: 'Klassisch ist für alle kostenlos. Die anderen Symbole gibt es mit einem Unterstützungs-Abo, und das gewählte bleibt, wenn es endet. Alle Funktionen von ImgZen sind kostenlos.',
+    note: 'ImgZen ist komplett kostenlos: alle Funktionen und alle Symbole, für alle. Keine In-App-Käufe.',
   },
 
   cta: {
@@ -192,9 +192,9 @@ export default {
     otherLanguages: 'Auch verfügbar auf',
     backHome: 'Zurück zu ImgZen',
     privacyTitle: 'Datenschutzerklärung',
-    privacyDescription: 'Wie ImgZen mit deinen Daten umgeht: Es werden keine personenbezogenen Daten erhoben, Bilder werden auf deinem Gerät konvertiert. Optionale Käufe wickelt Apple ab.',
+    privacyDescription: 'Wie ImgZen mit deinen Daten umgeht: Es werden keine personenbezogenen Daten erhoben, Bilder werden auf deinem Gerät konvertiert.',
     termsTitle: 'Nutzungsbedingungen',
-    termsDescription: 'Die Nutzungsbedingungen der App ImgZen: Apples Standard-EULA und einige kurze Ergänzungen — freiwillige Käufe, Haftung.',
+    termsDescription: 'Die Nutzungsbedingungen der App ImgZen: Apples Standard-EULA und einige kurze Ergänzungen — Haftung, Open Source.',
     redirecting: 'Weiterleitung …',
   },
 };
