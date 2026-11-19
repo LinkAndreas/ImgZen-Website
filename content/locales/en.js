@@ -179,9 +179,9 @@ export default {
   footer: {
     label: 'Legal and contact',
     privacy: 'Privacy Policy',
+    imprint: 'Legal Notice',
     terms: 'Terms of Use',
     feedback: 'Send Feedback',
-    github: 'Open source on GitHub',
     disclaimer:
       'Apple, the Apple logo, iPad, iPhone and App Store are trademarks of Apple Inc., registered in the U.S. and other countries.',
   },
@@ -195,7 +195,9 @@ export default {
     privacyTitle: 'Privacy Policy',
     privacyDescription: 'How ImgZen handles your data: no personal data is collected, and images are converted on your device.',
     termsTitle: 'Terms of Use',
-    termsDescription: 'The terms of use for the ImgZen app: Apple’s Standard EULA plus a few short additions — liability, open source.',
+    termsDescription: 'The terms of use for the ImgZen app: Apple’s Standard EULA plus a few short additions — liability.',
+    imprintTitle: 'Legal Notice (Impressum)',
+    imprintDescription: 'Legal notice (Impressum) for ImgZen: provider information pursuant to § 5 DDG.',
     redirecting: 'Redirecting…',
   },
 };
