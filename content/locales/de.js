@@ -8,7 +8,7 @@ export default {
       'Konvertiere Fotos und Bilder zwischen JPEG, HEIC, WebP, PNG, TIFF und BMP auf iPhone und iPad. Viele Bilder auf einmal, Qualität nach Wahl, Ergebnisse direkt teilen. Alles passiert auf deinem Gerät. Kostenlos, ohne Konto.',
     ogTitle: 'ImgZen — Der Bildkonverter',
     ogDescription: 'Konvertiere Bilder zwischen JPEG, HEIC, WebP, PNG, TIFF und BMP auf iPhone und iPad — direkt auf deinem Gerät.',
-    ogImageAlt: 'Das ImgZen-App-Symbol — eine Sonne über violetten und blauen Bergen — mit dem Schriftzug: ImgZen, The Image Converter.',
+    ogImageAlt: 'Das ImgZen-App-Icon — eine Sonne über violetten und blauen Bergen — mit dem Schriftzug: ImgZen, The Image Converter.',
   },
 
   common: {
@@ -160,29 +160,38 @@ export default {
   },
 
   icons: {
-    eyebrow: 'App-Symbole',
+    eyebrow: 'App-Icons',
     title: 'Mach es zu deinem.',
-    lede: 'Wähle eines von acht App-Symbolen — und ImgZen nimmt die Farben des gewählten an, vom Logo bis zum Hintergrund.',
-    label: 'App-Symbole',
+    lede: 'Wähle eines von acht App-Icons — und ImgZen nimmt die Farben des gewählten an, vom Logo bis zum Hintergrund.',
+    label: 'App-Icons',
     names: { classic: 'Klassisch', amethyst: 'Amethyst', blush: 'Zartrosa', ember: 'Glut', glacier: 'Gletscher', lagoon: 'Lagune', midnightGold: 'Mitternachtsgold', noir: 'Noir' },
-    note: 'ImgZen ist komplett kostenlos: alle Funktionen und alle Symbole, für alle. Keine In-App-Käufe.',
+    note: 'ImgZen ist komplett kostenlos: alle Funktionen und alle Icons, für alle. Keine In-App-Käufe.',
   },
 
   cta: {
-    iconAlt: 'ImgZen-App-Symbol',
+    iconAlt: 'ImgZen-App-Icon',
     title: 'Das Format, das du brauchst —<br />in Sekunden.',
     lede: 'ImgZen gibt es kostenlos im App Store für iPhone und iPad.',
-    meta: 'Verfügbar auf Deutsch und Englisch',
+    meta: 'Verfügbar in 11 Sprachen',
   },
 
   footer: {
     label: 'Rechtliches und Kontakt',
+    versions: 'Versionshistorie',
     privacy: 'Datenschutzerklärung',
     imprint: 'Impressum',
     terms: 'Nutzungsbedingungen',
     feedback: 'Feedback senden',
+    source: 'Open Source',
     disclaimer:
       'Apple, das Apple Logo, iPad, iPhone und App Store sind Marken der Apple Inc., die in den USA und weiteren Ländern eingetragen sind.',
+  },
+
+  versions: {
+    title: 'Versionshistorie',
+    lede: 'Was jede Version von ImgZen im App Store gebracht hat.',
+    description: 'Alle Versionen von ImgZen im App Store und was sie gebracht haben – Bildkonvertierung für iPhone und iPad.',
+    version: 'Version',
   },
 
   legal: {

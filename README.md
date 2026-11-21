@@ -1,7 +1,8 @@
 # ImgZen website
 
 Marketing site for [ImgZen](https://github.com/LinkAndreas/ImgZen) — the image converter for iPhone and iPad — in
-English and German, with its Privacy Policy and Terms of Use. Static HTML rendered at build time, built with Vite.
+eleven languages (English, German, French, Spanish, Italian, Portuguese (Brazil), Dutch, Japanese, Korean,
+Simplified Chinese and Russian), with its Privacy Policy, Terms of Use, Legal Notice and version history. Static HTML rendered at build time, built with Vite.
 Same structure as the [Breathia website](https://github.com/LinkAndreas/Breathia-Website).
 
 ```bash
@@ -15,14 +16,16 @@ npm run preview   # serve dist/
 
 | Path | Page |
 |---|---|
-| `/` · `/de/` | Landing page (English at the root) |
+| `/` · `/<lang>/` | Landing page (English at the root; `de`, `fr`, `es`, `it`, `pt-br`, `nl`, `ja`, `ko`, `zh`, `ru`) |
 | `/privacy/<lang>/` | Privacy Policy |
 | `/termsofuse/<lang>/` | Terms of Use |
-| `/privacy/` · `/termsofuse/` | Forward to the visitor's language |
+| `/imprint/<lang>/` | Legal Notice (Impressum; the German page is the binding one) |
+| `/versions/<lang>/` | Version history, from `content/releases.js` |
+| `/privacy/` · `/termsofuse/` · `/imprint/` · `/versions/` | Forward to the visitor's language |
 
-`/privacy/<lang>/` and `/termsofuse/<lang>/` are linked from the app (`SupportLinks.swift`) and set in App Store
+`/privacy/<lang>/`, `/termsofuse/<lang>/` and `/imprint/<lang>/` are linked from the app (`WebsiteLinks.swift`) and set in App Store
 Connect — keep them. On a first
-visit, the English root page forwards visitors whose browser prefers German; choosing a language in the switcher
+visit, the English root page forwards visitors whose browser prefers one of the other languages; choosing a language in the switcher
 is remembered and turns this off.
 
 ## Where things live
@@ -31,9 +34,10 @@ is remembered and turns this off.
 |---|---|
 | `content/locales/<lang>.js` | All page copy per language — keys must match `en.js` (checked at build) |
 | `content/legal/<doc>.<lang>.html` | Privacy Policy and Terms of Use text |
-| `content/site.js` | URLs, App Store ID, developer details, legal effective date, languages |
+| `content/site.js` | URLs, App Store ID, developer details, legal effective date, languages (URL code, BCP 47 tag, OG locale) |
+| `content/releases.js` | App Store releases with their notes in every language (the app has the same texts) |
 | `content/formats.js` | The six formats and the measured file sizes behind the format explorer |
-| `content/screenshots/<lang>/` | App screenshots, `<screen>-<light\|dark>.webp` |
+| `content/screenshots/<lang>/` | App screenshots, `<screen>-<light\|dark>.webp`; languages without their own show the English mockups (as do App Store badges missing from `public/images/badges/`) |
 | `content/brand/` | App icon (from the app repository's `ImgZen/Resources`) |
 | `scripts/templates/` | Page templates (layout, home, legal) |
 | `scripts/render.mjs` | Renders all pages into `site/` and writes `public/sitemap.xml` |
