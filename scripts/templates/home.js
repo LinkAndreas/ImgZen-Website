@@ -1,14 +1,19 @@
 // The landing page, one per language.
+import { existsSync } from 'node:fs';
 import { site } from '../../content/site.js';
 import { defaultQuality, formats, qualities, sample } from '../../content/formats.js';
 import devices from '../../content/devices.json' with { type: 'json' };
 import { renderDocument, storeBadge } from './layout.js';
-import { escapeHtml, fill, rel, routes, asset } from './util.js';
+import { asset, escapeHtml, fill, languages, languageTag, preferredLanguagesScript, rel, routes } from './util.js';
 
 const deviceSizes = {
   iphone: '(min-width: 960px) 340px, 70vw',
   ipad: '(min-width: 1100px) 1000px, 94vw',
 };
+
+/** Languages without their own mockups (public/images/devices/<lang>/) show the English ones. */
+const mockupLanguage = (lang) =>
+  existsSync(new URL(`../../public/images/devices/${lang}`, import.meta.url)) ? lang : languages[0];
 
 /**
  * A screenshot inside its device frame (composited by scripts/build-images.mjs), taken from the
@@ -16,8 +21,9 @@ const deviceSizes = {
  */
 function device(lang, kind, name, { alt, className = '', eager = false }) {
   const { width, height, widths } = devices[kind];
-  const set = (scheme) => widths.map((w) => `${asset(`/images/devices/${lang}/${name}-${scheme}-${w}.webp`)} ${w}w`).join(', ');
-  const fallback = asset(`/images/devices/${lang}/${name}-light-${widths[0]}.webp`);
+  const folder = mockupLanguage(lang);
+  const set = (scheme) => widths.map((w) => `${asset(`/images/devices/${folder}/${name}-${scheme}-${w}.webp`)} ${w}w`).join(', ');
+  const fallback = asset(`/images/devices/${folder}/${name}-light-${widths[0]}.webp`);
   const loading = eager ? ' fetchpriority="high"' : ' loading="lazy"';
   return `<figure class="device device--${kind}${className ? ` ${className}` : ''}">
               <picture>
@@ -42,7 +48,7 @@ const icon = (name, className) => `<svg class="${className}" viewBox="0 0 24 24"
 
 /** Sizes as the app shows them: one decimal, the language's decimal separator. */
 const megabytes = (lang, mb) =>
-  `${new Intl.NumberFormat(lang, { minimumFractionDigits: 1, maximumFractionDigits: 1 }).format(mb)} MB`;
+  `${new Intl.NumberFormat(languageTag(lang), { minimumFractionDigits: 1, maximumFractionDigits: 1 }).format(mb)} MB`;
 
 const largest = Math.max(...formats.map((f) => (f.lossy ? Math.max(...Object.values(f.megabytes)) : f.megabytes)));
 const barWidth = (mb) => `${Math.max(2, (mb / largest) * 100).toFixed(1)}%`;
@@ -70,7 +76,7 @@ function explorer(t, lang) {
   };
   const list = (lossy) => formats.filter((f) => f.lossy === lossy).map(row).join('\n                ');
 
-  return `<div class="explorer" data-explorer data-largest="${largest}" data-lang="${lang}">
+  return `<div class="explorer" data-explorer data-largest="${largest}" data-number-locale="${languageTag(lang)}">
               <div class="explorer__top">
                 <div class="explorer__sample">
                   <span class="explorer__label">${t.formats.sampleLabel}</span>
@@ -103,7 +109,7 @@ const languageRedirect = (dir) => `<script>
         try {
           if (localStorage.getItem('imgzen.lang')) return;
           var supported = ${JSON.stringify(site.languages.map((l) => l.code).slice(1))};
-          var preferred = (navigator.languages || [navigator.language]).map(function (l) { return String(l).slice(0, 2).toLowerCase(); });
+          var preferred = ${preferredLanguagesScript()};
           for (var i = 0; i < preferred.length; i++) {
             if (preferred[i] === '${site.languages[0].code}') return;
             if (supported.indexOf(preferred[i]) !== -1) { location.replace('${dir}' + preferred[i] + '/' + location.hash); return; }
@@ -157,7 +163,7 @@ export function renderHome(lang, t) {
     url: site.url + dir,
     downloadUrl: site.appStoreUrl,
     image: `${site.url}${asset('og-image.png')}`,
-    inLanguage: site.languages.map((l) => l.code),
+    inLanguage: site.languages.map((l) => l.tag),
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
     author: { '@type': 'Person', name: site.developer.name },
   };

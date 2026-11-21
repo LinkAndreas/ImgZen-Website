@@ -173,17 +173,25 @@ export default {
     iconAlt: 'ImgZen app icon',
     title: 'The format you need,<br />in seconds.',
     lede: 'ImgZen is free on the App Store for iPhone and iPad.',
-    meta: 'Available in English and Deutsch',
+    meta: 'Available in 11 languages',
   },
 
   footer: {
     label: 'Legal and contact',
+    versions: 'Version History',
     privacy: 'Privacy Policy',
     imprint: 'Legal Notice',
     terms: 'Terms of Use',
     feedback: 'Send Feedback',
     disclaimer:
       'Apple, the Apple logo, iPad, iPhone and App Store are trademarks of Apple Inc., registered in the U.S. and other countries.',
+  },
+
+  versions: {
+    title: 'Version history',
+    lede: 'What’s new in each version of ImgZen on the App Store.',
+    description: 'Every ImgZen release on the App Store and what it brought — image conversion for iPhone and iPad.',
+    version: 'Version',
   },
 
   legal: {
