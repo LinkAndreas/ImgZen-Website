@@ -5,6 +5,80 @@
 
 export const releases = [
   {
+    version: '1.9.0',
+    date: '2026-11',
+    summary: {
+      en: 'ImgZen has its own Settings now and speaks eleven languages:',
+      de: 'ImgZen hat jetzt eigene Einstellungen und spricht elf Sprachen:',
+      fr: 'ImgZen a désormais ses propres Réglages et parle onze langues :',
+      es: 'ImgZen ahora tiene sus propios Ajustes y habla once idiomas:',
+      it: 'ImgZen ora ha le sue Impostazioni e parla undici lingue:',
+      'pt-br': 'O ImgZen agora tem seus próprios Ajustes e fala onze idiomas:',
+      nl: 'ImgZen heeft nu eigen Instellingen en spreekt elf talen:',
+      ja: 'ImgZenに専用の設定が加わり、11の言語に対応しました：',
+      ko: '이제 ImgZen에 전용 설정이 생기고 11개 언어를 지원해요.',
+      zh: 'ImgZen 现已拥有独立的设置，并支持十一种语言：',
+      ru: 'Теперь у ImgZen есть свои Настройки и одиннадцать языков:',
+    },
+    notes: {
+      en: [
+        'The gear button (or ⌘, on a keyboard) opens the new Settings — the app icon, feedback, the legal pages and the open-source licenses, all in one place instead of the ⋯ menu.',
+        'Under Settings › Version History, you can see what changed in every version.',
+        'ImgZen now speaks Spanish, French, Italian, Portuguese (Brazil), Dutch, Japanese, Korean, Chinese (Simplified) and Russian, alongside English and German.',
+      ],
+      de: [
+        'Das Zahnrad (mit Tastatur auch ⌘,) öffnet die neuen Einstellungen – App-Icon, Feedback, rechtliche Seiten und Open-Source-Lizenzen an einem Ort statt im ⋯-Menü.',
+        'Unter Einstellungen › Versionshistorie siehst du, was sich in jeder Version geändert hat.',
+        'ImgZen spricht jetzt neben Deutsch und Englisch auch Spanisch, Französisch, Italienisch, Portugiesisch (Brasilien), Niederländisch, Japanisch, Koreanisch, Chinesisch (vereinfacht) und Russisch.',
+      ],
+      fr: [
+        'Le bouton en forme d’engrenage (ou ⌘, sur un clavier) ouvre les nouveaux Réglages : l’icône de l’app, ton avis, les pages juridiques et les licences open source, tout au même endroit au lieu du menu ⋯.',
+        'Dans Réglages › Historique des versions, tu vois ce qui a changé dans chaque version.',
+        'En plus de l’anglais et de l’allemand, ImgZen parle désormais espagnol, français, italien, portugais (Brésil), néerlandais, japonais, coréen, chinois (simplifié) et russe.',
+      ],
+      es: [
+        'El botón del engranaje (o ⌘, con un teclado) abre los nuevos Ajustes: el icono de la app, los comentarios, las páginas legales y las licencias de código abierto, todo en un solo lugar en vez del menú ⋯.',
+        'En Ajustes › Historial de versiones puedes ver qué cambió en cada versión.',
+        'Además de inglés y alemán, ImgZen ahora habla español, francés, italiano, portugués (Brasil), neerlandés, japonés, coreano, chino (simplificado) y ruso.',
+      ],
+      it: [
+        'Il pulsante con l’ingranaggio (o ⌘, con una tastiera) apre le nuove Impostazioni: icona dell’app, feedback, pagine legali e licenze open source, tutto in un unico posto invece che nel menu ⋯.',
+        'In Impostazioni › Cronologia versioni puoi vedere cosa è cambiato in ogni versione.',
+        'Oltre a inglese e tedesco, ImgZen ora parla spagnolo, francese, italiano, portoghese (Brasile), olandese, giapponese, coreano, cinese (semplificato) e russo.',
+      ],
+      'pt-br': [
+        'O botão de engrenagem (ou ⌘, no teclado) abre os novos Ajustes — o ícone do app, o feedback, as páginas legais e as licenças de código aberto, tudo num só lugar em vez do menu ⋯.',
+        'Em Ajustes › Histórico de versões, você vê o que mudou em cada versão.',
+        'Além de inglês e alemão, o ImgZen agora fala espanhol, francês, italiano, português (Brasil), holandês, japonês, coreano, chinês (simplificado) e russo.',
+      ],
+      nl: [
+        'De tandwielknop (of ⌘, op een toetsenbord) opent de nieuwe Instellingen – het appsymbool, feedback, de juridische pagina’s en de opensourcelicenties, alles op één plek in plaats van in het ⋯-menu.',
+        'Onder Instellingen › Versiegeschiedenis zie je wat er in elke versie is veranderd.',
+        'Naast Engels en Duits spreekt ImgZen nu ook Spaans, Frans, Italiaans, Portugees (Brazilië), Nederlands, Japans, Koreaans, Chinees (vereenvoudigd) en Russisch.',
+      ],
+      ja: [
+        '歯車ボタン（キーボードでは⌘,）で新しい設定が開きます。Appアイコン、フィードバック、法的情報、オープンソースライセンスを、「⋯」メニューの代わりに1か所にまとめました。',
+        '「設定」›「バージョン履歴」で、各バージョンの変更点を確認できます。',
+        '英語とドイツ語に加えて、スペイン語、フランス語、イタリア語、ポルトガル語（ブラジル）、オランダ語、日本語、韓国語、中国語（簡体字）、ロシア語に対応しました。',
+      ],
+      ko: [
+        '톱니바퀴 버튼(키보드에서는 ⌘,)을 누르면 새로운 설정이 열려요. 앱 아이콘, 피드백, 법적 정보, 오픈 소스 라이선스를 ⋯ 메뉴 대신 한곳에 모았어요.',
+        '설정 › 버전 기록에서 버전마다 무엇이 바뀌었는지 확인할 수 있어요.',
+        '이제 영어와 독일어 외에도 스페인어, 프랑스어, 이탈리아어, 포르투갈어(브라질), 네덜란드어, 일본어, 한국어, 중국어(간체), 러시아어를 지원해요.',
+      ],
+      zh: [
+        '齿轮按钮（或键盘上的 ⌘,）可打开全新的设置：App 图标、反馈、法律页面和开源许可证集中于一处，取代了 ⋯ 菜单。',
+        '在“设置 › 版本历史”中，可以查看每个版本的更新内容。',
+        '除英语和德语外，ImgZen 现已支持西班牙语、法语、意大利语、葡萄牙语（巴西）、荷兰语、日语、韩语、简体中文和俄语。',
+      ],
+      ru: [
+        'Кнопка с шестерёнкой (или ⌘, на клавиатуре) открывает новые Настройки — значок приложения, отзывы, юридические страницы и лицензии открытого ПО в одном месте вместо меню ⋯.',
+        'В разделе Настройки › История версий ты видишь, что изменилось в каждой версии.',
+        'Помимо английского и немецкого, ImgZen теперь говорит на испанском, французском, итальянском, португальском (Бразилия), нидерландском, японском, корейском, китайском (упрощённом) и русском.',
+      ],
+    },
+  },
+  {
     version: '1.8.1',
     date: '2026-11',
     summary: {
