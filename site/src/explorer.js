@@ -7,7 +7,7 @@ export function initExplorer(root) {
   const hint = root.querySelector('[data-quality-hint]');
   const hints = JSON.parse(root.querySelector('[data-quality-hints]').textContent);
   const largest = Number(root.dataset.largest);
-  const number = new Intl.NumberFormat(root.dataset.lang, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  const number = new Intl.NumberFormat(root.dataset.numberLocale, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
   const buttons = [...chips.querySelectorAll('[data-quality]')];
   chips.hidden = false;
 

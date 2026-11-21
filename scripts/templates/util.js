@@ -15,6 +15,7 @@ export const routes = {
   privacy: (lang) => `privacy/${lang}/`,
   terms: (lang) => `termsofuse/${lang}/`,
   imprint: (lang) => `imprint/${lang}/`,
+  versions: (lang) => `versions/${lang}/`,
 };
 
 /** A relative href from one page directory to another (or to a file/anchor). */
@@ -43,5 +44,22 @@ export const escapeHtml = (s) =>
 export const fill = (template, values) =>
   template.replace(/\{(\w+)\}/g, (match, key) => (key in values ? values[key] : match));
 
-export const languageName = (code) => site.languages.find((l) => l.code === code).name;
-export const ogLocale = (code) => site.languages.find((l) => l.code === code).locale;
+const language = (code) => site.languages.find((l) => l.code === code);
+export const languageName = (code) => language(code).name;
+export const ogLocale = (code) => language(code).locale;
+/** BCP 47 tag for lang/hreflang attributes and Intl (the URL code may differ, e.g. pt-br → pt-BR). */
+export const languageTag = (code) => language(code).tag;
+/** The colon after a label, in the language's typography ("Label: value", French "Label : value", Japanese/Chinese "Label：value"). */
+export const colon = (code) => (code === 'fr' ? '\u202F: ' : code === 'ja' || code === 'zh' ? '：' : ': ');
+/** Short label for the language switcher button, e.g. "PT" for pt-br. */
+export const languageShort = (code) => code.split('-')[0].toUpperCase();
+
+/**
+ * Maps a browser language's primary subtag to a site language code (e.g. pt → pt-br, zh → zh),
+ * for the client-side redirects. Use with preferredLanguagesScript().
+ */
+export const browserLanguageMap = Object.fromEntries(site.languages.map((l) => [l.tag.split('-')[0].toLowerCase(), l.code]));
+
+/** Client JS expression: the visitor's preferred languages as site codes (unsupported ones as null). */
+export const preferredLanguagesScript = () =>
+  `(navigator.languages || [navigator.language]).map(function (l) { return ${JSON.stringify(browserLanguageMap)}[String(l).split('-')[0].toLowerCase()] || null; })`;
