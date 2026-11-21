@@ -183,6 +183,7 @@ export default {
     imprint: '法的表示',
     terms: '利用規約',
     feedback: 'フィードバックを送信',
+    source: 'オープンソース',
     disclaimer:
       'Apple、Appleのロゴ、iPad、iPhone、App Storeは、米国およびその他の国や地域で登録されたApple Inc.の商標です。',
   },

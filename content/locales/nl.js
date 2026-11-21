@@ -183,6 +183,7 @@ export default {
     imprint: 'Juridische informatie',
     terms: 'Gebruiksvoorwaarden',
     feedback: 'Stuur feedback',
+    source: 'Open source',
     disclaimer:
       'Apple, het Apple-logo, iPad, iPhone en App Store zijn handelsmerken van Apple Inc., geregistreerd in de VS en andere landen.',
   },

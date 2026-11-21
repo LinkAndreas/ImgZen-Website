@@ -183,6 +183,7 @@ export default {
     imprint: '법적 고지',
     terms: '이용 약관',
     feedback: '피드백 보내기',
+    source: '오픈 소스',
     disclaimer:
       'Apple, Apple 로고, iPad, iPhone 및 App Store는 미국과 기타 국가에서 등록된 Apple Inc.의 상표예요.',
   },

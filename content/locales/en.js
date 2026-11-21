@@ -183,6 +183,7 @@ export default {
     imprint: 'Legal Notice',
     terms: 'Terms of Use',
     feedback: 'Send Feedback',
+    source: 'Open Source',
     disclaimer:
       'Apple, the Apple logo, iPad, iPhone and App Store are trademarks of Apple Inc., registered in the U.S. and other countries.',
   },

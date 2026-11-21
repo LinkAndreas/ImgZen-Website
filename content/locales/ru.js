@@ -183,6 +183,7 @@ export default {
     imprint: 'Выходные данные',
     terms: 'Условия использования',
     feedback: 'Отправить отзыв',
+    source: 'Открытый код',
     disclaimer:
       'Apple, логотип Apple, iPad, iPhone и App Store являются товарными знаками Apple Inc., зарегистрированными в США и других странах.',
   },

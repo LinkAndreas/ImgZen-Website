@@ -182,6 +182,7 @@ export default {
     imprint: 'Impressum',
     terms: 'Nutzungsbedingungen',
     feedback: 'Feedback senden',
+    source: 'Open Source',
     disclaimer:
       'Apple, das Apple Logo, iPad, iPhone und App Store sind Marken der Apple Inc., die in den USA und weiteren Ländern eingetragen sind.',
   },

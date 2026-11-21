@@ -183,6 +183,7 @@ export default {
     imprint: 'Aviso legal',
     terms: 'Termos de Uso',
     feedback: 'Enviar feedback',
+    source: 'Código aberto',
     disclaimer:
       'Apple, o logotipo da Apple, iPad, iPhone e App Store são marcas comerciais da Apple Inc., registradas nos EUA e em outros países.',
   },
