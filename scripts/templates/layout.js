@@ -54,6 +54,14 @@ function languageSwitcher({ lang, page, dir, t, variant }) {
   </details>`;
 }
 
+// Tells search engines the name of the site; read from the root page only.
+const websiteJsonLd = `<script type="application/ld+json">${JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'ImgZen',
+  url: site.url,
+})}</script>`;
+
 export function renderDocument({ lang, t, page, title, description, content, head = '', ogTitle, ogDescription, bodyClass = '' }) {
   const dir = routes[page](lang);
   const home = routes.home(lang);
@@ -72,6 +80,7 @@ export function renderDocument({ lang, t, page, title, description, content, hea
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>${escapeHtml(title)}</title>
     <meta name="description" content="${escapeHtml(description)}" />
+    <meta name="robots" content="max-image-preview:large" />
     <link rel="canonical" href="${url}" />
     ${alternates}
     <link rel="alternate" hreflang="x-default" href="${absolute(routes[page](languages[0]))}" />
@@ -92,7 +101,7 @@ export function renderDocument({ lang, t, page, title, description, content, hea
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="${escapeHtml(t.meta.ogImageAlt)}" />
     <meta name="twitter:card" content="summary_large_image" />
-    ${head}
+    ${dir === '' ? `${websiteJsonLd}\n    ` : ''}${head}
     <script>
       document.documentElement.classList.add('js');
       try {
