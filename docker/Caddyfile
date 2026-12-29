@@ -30,9 +30,9 @@
 	# Also redirects directory URLs such as /privacy/en (linked from the app) to /privacy/en/.
 	file_server
 
-	# Unknown paths go to the home page.
-	handle_errors {
-		@notFound expression {err.status_code} == 404
-		redir @notFound / 302
+	# Unknown paths get the site's 404 page with a real 404 status.
+	handle_errors 404 {
+		rewrite * /404.html
+		file_server
 	}
 }
